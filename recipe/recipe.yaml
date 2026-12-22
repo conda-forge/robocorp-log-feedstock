@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: robocorp-log
-  version: "3.1.7"
+  version: "3.1.8"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/r/robocorp-log/robocorp_log-${{ version }}.tar.gz
-  sha256: 182b9832e6ef312c94fde3df536682a6673a915aa5d74653785d5b3892f075e4
+  sha256: c13f10988d7a38490f00fc80d4090ba48f9bd35b0a1ddea2302240611d4916a9
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script:
     - cp ${{ RECIPE_DIR }}/README.md ${{ SRC_DIR }}/README.md
